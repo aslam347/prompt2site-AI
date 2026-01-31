@@ -1,0 +1,155 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machine Learning Engineer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #1e1e1e;
+            color: #ffffff;
+        }
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #282c34;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        h2 {
+            font-size: 1.5em;
+            margin: 10px 0;
+            color: #61dafb;
+        }
+        .hero {
+            padding: 100px 20px;
+            background: linear-gradient(to right, #1e1e1e, #282c34);
+        }
+        .about, .skills, .projects, .contact {
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 20px;
+        }
+        .skill {
+            background-color: #282c34;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .project {
+            background-color: #282c34;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        input, textarea {
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background-color: #3c3f42;
+            color: #ffffff;
+        }
+        button {
+            padding: 10px;
+            background-color: #61dafb;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #282c34;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #282c34;
+        }
+        .socials a {
+            margin: 0 10px;
+            color: #61dafb;
+            text-decoration: none;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+
+<header class="hero">
+    <h1>John Doe</h1>
+    <h2>Machine Learning Engineer</h2>
+    <p>Building intelligent systems with data-driven solutions.</p>
+</header>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>I am a passionate machine learning engineer specializing in developing innovative solutions to complex problems. With a background in computer science and a love for data, I strive to create models that make a difference.</p>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <div class="skill">Python</div>
+    <div class="skill">TensorFlow</div>
+    <div class="skill">PyTorch</div>
+    <div class="skill">Scikit-Learn</div>
+    <div class="skill">Data Visualization</div>
+    <div class="skill">SQL</div>
+</section>
+
+<section class="projects">
+    <h2>Projects Showcase</h2>
+    <div class="project">
+        <h3>Project 1</h3>
+        <p>Developed a predictive model for sales forecasting using time series analysis.</p>
+    </div>
+    <div class="project">
+        <h3>Project 2</h3>
+        <p>Created a recommendation system for an e-commerce platform using collaborative filtering.</p>
+    </div>
+    <div class="project">
+        <h3>Project 3</h3>
+        <p>Implemented a computer vision application to detect objects in images using deep learning.</p>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <div class="socials">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+    </div>
+    <p>&copy; 2023 John Doe</p>
+</footer>
+
+</body>
+</html>
+```
